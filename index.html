@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagination is the Key | Your AI Learning Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --honey: #E8A817;
+            --honey-light: #F5C842;
+            --amber: #C4880B;
+            --dark-amber: #8B5E0A;
+            --cream: #FFF9EC;
+            --cream-mid: #FFF3D6;
+            --warm-white: #FFFDF7;
+            --rich-brown: #3D2009;
+            --brown-mid: #5C3A15;
+            --brown-soft: #7A5230;
+            --charcoal: #1C1108;
+            --bee-black: #1A1006;
+            --success: #6B9B37;
+            --copied-glow: #F5C842;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        /* ========================================
+           HERO SECTION
+        ======================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            background: var(--cream);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 80% 60% at 50% 40%, rgba(232,168,23,0.08) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 40% at 20% 80%, rgba(196,136,11,0.05) 0%, transparent 60%),
+                radial-gradient(ellipse 40% 40% at 80% 20%, rgba(245,200,66,0.06) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        /* Floating bee SVG */
+        .bee-float {
+            position: relative;
+            width: 80px;
+            height: 80px;
+            margin-bottom: 2rem;
+            animation: beeFloat 4s ease-in-out infinite;
+            opacity: 0;
+            animation-delay: 0.3s;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes beeFloat {
+            0%, 100% { transform: translateY(0) rotate(-2deg); opacity: 1; }
+            25% { transform: translateY(-12px) rotate(1deg); }
+            50% { transform: translateY(-6px) rotate(-1deg); opacity: 1; }
+            75% { transform: translateY(-14px) rotate(2deg); }
+        }
+
+        .hero-title {
+            font-family: 'Fraunces', serif;
+            font-weight: 900;
+            font-size: clamp(3rem, 8vw, 6.5rem);
+            line-height: 1.05;
+            color: var(--rich-brown);
+            margin-bottom: 0.3em;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 1s ease-out 0.5s forwards;
+        }
+
+        .hero-title .highlight {
+            color: var(--honey);
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-subtitle {
+            font-family: 'DM Sans', sans-serif;
+            font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+            color: var(--brown-soft);
+            max-width: 520px;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeUp 1s ease-out 0.8s forwards;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease-out 1.2s forwards;
+        }
+
+        .scroll-indicator span {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--brown-soft);
+            font-weight: 500;
+        }
+
+        .scroll-arrow {
+            width: 20px;
+            height: 20px;
+            border-right: 2px solid var(--amber);
+            border-bottom: 2px solid var(--amber);
+            transform: rotate(45deg);
+            animation: bounceArrow 2s ease-in-out infinite;
+        }
+
+        @keyframes bounceArrow {
+            0%, 100% { transform: rotate(45deg) translateY(0); }
+            50% { transform: rotate(45deg) translateY(6px); }
+        }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ========================================
+           SCROLL-REVEAL BOLD TEXT SECTION
+        ======================================== */
+        .philosophy {
+            padding: 6rem 2rem 5rem;
+            background: var(--rich-brown);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .philosophy::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 60% 50% at 30% 50%, rgba(232,168,23,0.06) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .philosophy-inner {
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .reveal-text {
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+            font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+            line-height: 1.55;
+            color: rgba(255, 249, 236, 0.12);
+            transition: none;
+        }
+
+        .reveal-text .word {
+            transition: color 0.35s ease, text-shadow 0.35s ease;
+            display: inline;
+        }
+
+        .reveal-text .word.revealed {
+            color: var(--cream);
+        }
+
+        .reveal-text .word.revealed.accent {
+            color: var(--honey-light);
+            text-shadow: 0 0 30px rgba(232,168,23,0.2);
+        }
+
+        .reveal-text .sentence {
+            display: block;
+            margin-bottom: 1.2em;
+        }
+
+        /* ========================================
+           WHEN YOU GET STUCK — METHOD CARDS
+        ======================================== */
+        .methods {
+            padding: 6rem 2rem;
+            background: var(--cream);
+            position: relative;
+        }
+
+        .section-label {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--amber);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: 'Fraunces', serif;
+            font-weight: 800;
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
+            line-height: 1.15;
+            color: var(--rich-brown);
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .section-sub {
+            font-size: 1.1rem;
+            color: var(--brown-soft);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 3.5rem;
+        }
+
+        .method-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .method-card {
+            background: var(--warm-white);
+            border: 1px solid rgba(196,136,11,0.15);
+            border-radius: 16px;
+            padding: 2rem;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .method-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .method-card:nth-child(2) { transition-delay: 0.15s; }
+        .method-card:nth-child(3) { transition-delay: 0.3s; }
+
+        .method-card:hover {
+            box-shadow: 0 12px 40px rgba(61,32,9,0.08);
+            border-color: rgba(232,168,23,0.3);
+        }
+
+        .method-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.2rem;
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, var(--honey) 0%, var(--amber) 100%);
+            color: white;
+        }
+
+        .method-card h3 {
+            font-family: 'Fraunces', serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--rich-brown);
+            margin-bottom: 0.6rem;
+        }
+
+        .method-card p {
+            font-size: 0.95rem;
+            color: var(--brown-soft);
+            line-height: 1.6;
+        }
+
+        .method-card .shortcut {
+            display: inline-block;
+            margin-top: 0.8rem;
+            padding: 0.3rem 0.7rem;
+            background: var(--cream-mid);
+            border-radius: 6px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--dark-amber);
+            font-family: 'DM Sans', sans-serif;
+            letter-spacing: 0.02em;
+        }
+
+        /* ========================================
+           POWER PHRASES — COPY ON CLICK
+        ======================================== */
+        .phrases {
+            padding: 6rem 2rem;
+            background: var(--rich-brown);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .phrases::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 50% 60% at 70% 30%, rgba(245,200,66,0.04) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .phrases .section-label { color: var(--honey-light); }
+        .phrases .section-title { color: var(--cream); }
+        .phrases .section-sub { color: rgba(255,249,236,0.6); }
+
+        .phrase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .phrase-card {
+            background: rgba(255,249,236,0.06);
+            border: 1px solid rgba(245,200,66,0.15);
+            border-radius: 12px;
+            padding: 1.2rem 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            opacity: 0;
+            transform: translateY(20px);
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+        }
+
+        .phrase-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .phrase-card:hover {
+            background: rgba(245,200,66,0.1);
+            border-color: rgba(245,200,66,0.35);
+            transform: translateY(-2px);
+        }
+
+        .phrase-card:active {
+            transform: scale(0.98);
+        }
+
+        .phrase-card.copied {
+            border-color: var(--honey-light);
+            background: rgba(245,200,66,0.15);
+        }
+
+        .phrase-card.copied::after {
+            content: 'Copied!';
+            position: absolute;
+            right: 1.2rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--honey-light);
+            letter-spacing: 0.05em;
+            animation: copiedPop 0.3s ease;
+        }
+
+        @keyframes copiedPop {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .phrase-icon {
+            flex-shrink: 0;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: rgba(245,200,66,0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: var(--honey-light);
+            transition: background 0.3s ease;
+        }
+
+        .phrase-card:hover .phrase-icon {
+            background: rgba(245,200,66,0.2);
+        }
+
+        .phrase-text {
+            font-family: 'Fraunces', serif;
+            font-weight: 400;
+            font-style: italic;
+            font-size: 1rem;
+            color: var(--cream);
+            line-height: 1.45;
+        }
+
+        .phrase-hint {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.82rem;
+            color: rgba(255,249,236,0.35);
+            font-weight: 500;
+        }
+
+        /* ========================================
+           CONVERSATION MINDSET — BEFORE/AFTER
+        ======================================== */
+        .mindset {
+            padding: 6rem 2rem;
+            background: var(--cream);
+        }
+
+        .mindset-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+        }
+
+        @media (max-width: 600px) {
+            .comparison { grid-template-columns: 1fr; }
+        }
+
+        .comp-card {
+            border-radius: 16px;
+            padding: 2rem;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .comp-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .comp-card.before {
+            background: rgba(61,32,9,0.04);
+            border: 1px solid rgba(61,32,9,0.08);
+        }
+
+        .comp-card.after {
+            background: linear-gradient(135deg, rgba(232,168,23,0.08) 0%, rgba(245,200,66,0.12) 100%);
+            border: 1px solid rgba(232,168,23,0.2);
+            transition-delay: 0.15s;
+        }
+
+        .comp-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .comp-card.before .comp-label { color: var(--brown-soft); }
+        .comp-card.after .comp-label { color: var(--amber); }
+
+        .comp-card h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--rich-brown);
+        }
+
+        .comp-card p {
+            font-size: 0.92rem;
+            color: var(--brown-soft);
+            line-height: 1.6;
+        }
+
+        .comp-bar-track {
+            height: 8px;
+            background: rgba(61,32,9,0.06);
+            border-radius: 4px;
+            margin-top: 1.2rem;
+            overflow: hidden;
+        }
+
+        .comp-bar-fill {
+            height: 100%;
+            border-radius: 4px;
+            width: 0;
+            transition: width 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .comp-card.before .comp-bar-fill {
+            background: var(--brown-soft);
+        }
+
+        .comp-card.after .comp-bar-fill {
+            background: linear-gradient(90deg, var(--amber), var(--honey-light));
+        }
+
+        .comp-card.visible .comp-bar-fill.short { width: 25%; }
+        .comp-card.visible .comp-bar-fill.long { width: 92%; }
+
+        .comp-stat {
+            margin-top: 0.6rem;
+            font-family: 'Fraunces', serif;
+            font-weight: 800;
+            font-size: 1.6rem;
+        }
+
+        .comp-card.before .comp-stat { color: var(--brown-soft); }
+        .comp-card.after .comp-stat { color: var(--honey); }
+
+        /* ========================================
+           HONEYCOMB NAVIGATION
+        ======================================== */
+        .explore {
+            padding: 6rem 2rem 7rem;
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .explore::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 50% 50% at 50% 50%, rgba(232,168,23,0.04) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .explore .section-label { color: var(--honey-light); }
+        .explore .section-title { color: var(--cream); margin-bottom: 0.6rem; }
+        .explore .section-sub { color: rgba(255,249,236,0.5); margin-bottom: 3rem; }
+
+        .honeycomb {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            max-width: 750px;
+            margin: 0 auto 3rem;
+        }
+
+        .hex-link {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            background: linear-gradient(135deg, rgba(232,168,23,0.12), rgba(196,136,11,0.08));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: scale(0.7);
+            cursor: pointer;
+        }
+
+        .hex-link.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .hex-link:hover {
+            background: linear-gradient(135deg, rgba(232,168,23,0.3), rgba(245,200,66,0.2));
+            transform: scale(1.08);
+        }
+
+        .hex-link::before {
+            content: '';
+            position: absolute;
+            inset: 2px;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            background: var(--charcoal);
+            z-index: 0;
+            transition: background 0.4s ease;
+        }
+
+        .hex-link:hover::before {
+            background: rgba(28,17,8,0.85);
+        }
+
+        .hex-content {
+            position: relative;
+            z-index: 1;
+            padding: 0.8rem;
+        }
+
+        .hex-emoji {
+            font-size: 1.5rem;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .hex-label {
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--cream);
+            line-height: 1.3;
+        }
+
+        .hex-link:hover .hex-label {
+            color: var(--honey-light);
+        }
+
+        .cta-row {
+            text-align: center;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 1rem 2.2rem;
+            background: linear-gradient(135deg, var(--honey), var(--amber));
+            color: var(--rich-brown);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            border-radius: 60px;
+            transition: all 0.3s ease;
+            letter-spacing: 0.02em;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(232,168,23,0.3);
+        }
+
+        .cta-button svg {
+            width: 18px;
+            height: 18px;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover svg {
+            transform: translateX(3px);
+        }
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+        .footer {
+            padding: 3rem 2rem;
+            background: var(--bee-black);
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: rgba(255,249,236,0.4);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover { color: var(--honey-light); }
+
+        .footer-note {
+            font-size: 0.78rem;
+            color: rgba(255,249,236,0.2);
+        }
+
+        /* ========================================
+           RESPONSIVE
+        ======================================== */
+        @media (max-width: 768px) {
+            .hero { padding: 2rem 1.5rem; }
+            .philosophy, .methods, .phrases, .mindset, .explore {
+                padding: 4rem 1.5rem;
+            }
+            .hex-link {
+                width: 120px;
+                height: 120px;
+            }
+            .hex-label { font-size: 0.65rem; }
+            .hex-emoji { font-size: 1.2rem; }
+            .phrase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hex-link {
+                width: 105px;
+                height: 105px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+    <div class="bee-float">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="40" cy="42" rx="18" ry="20" fill="#E8A817"/>
+            <ellipse cx="40" cy="42" rx="18" ry="20" fill="url(#beeStripes)"/>
+            <defs>
+                <pattern id="beeStripes" x="0" y="0" width="80" height="10" patternUnits="userSpaceOnUse">
+                    <rect x="0" y="0" width="80" height="5" fill="transparent"/>
+                    <rect x="0" y="5" width="80" height="5" fill="#1A1006" opacity="0.7"/>
+                </pattern>
+            </defs>
+            <ellipse cx="40" cy="26" rx="10" ry="9" fill="#1A1006"/>
+            <ellipse cx="32" cy="24" rx="3" ry="2.5" fill="white" opacity="0.9"/>
+            <ellipse cx="48" cy="24" rx="3" ry="2.5" fill="white" opacity="0.9"/>
+            <ellipse cx="32" cy="24.5" rx="1.5" ry="1.5" fill="#1A1006"/>
+            <ellipse cx="48" cy="24.5" rx="1.5" ry="1.5" fill="#1A1006"/>
+            <path d="M26 30 Q14 14 22 8" stroke="rgba(255,249,236,0.5)" stroke-width="1.2" fill="none"/>
+            <circle cx="22" cy="8" r="2" fill="var(--honey)"/>
+            <path d="M54 30 Q66 14 58 8" stroke="rgba(255,249,236,0.5)" stroke-width="1.2" fill="none"/>
+            <circle cx="58" cy="8" r="2" fill="var(--honey)"/>
+            <ellipse cx="24" cy="36" rx="14" ry="7" fill="rgba(255,249,236,0.25)" transform="rotate(-30 24 36)"/>
+            <ellipse cx="56" cy="36" rx="14" ry="7" fill="rgba(255,249,236,0.25)" transform="rotate(30 56 36)"/>
+        </svg>
+    </div>
+    <h1 class="hero-title"><span class="highlight">Imagination</span> is the Key</h1>
+    <p class="hero-subtitle">A daily blog of AI experiments, workflows, and creative applications. We found that imagination was the only thing standing in the way.</p>
+    <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-arrow"></div>
+    </div>
+</section>
+
+<!-- ============ SCROLL-REVEAL PHILOSOPHY ============ -->
+<section class="philosophy">
+    <div class="philosophy-inner">
+        <div class="reveal-text" id="revealText">
+            <span class="sentence">
+                Our goal isn't to hand you fish.
+            </span>
+            <span class="sentence">
+                It's to <span class="accent">scaffold</span> you into becoming a competition bass fisherman.
+            </span>
+            <span class="sentence">
+                That means some of what you encounter here will feel <span class="accent">opaque</span> at first.
+            </span>
+            <span class="sentence">
+                That's by design.
+            </span>
+            <span class="sentence">
+                The <span class="accent">discomfort</span> is where the learning happens.
+            </span>
+        </div>
+    </div>
+</section>
+
+<!-- ============ METHOD CARDS ============ -->
+<section class="methods">
+    <p class="section-label">When You Get Stuck</p>
+    <h2 class="section-title">Don't bail. Try these.</h2>
+    <p class="section-sub">Start with whatever entries interest you. When something feels like too much, use your AI to help you understand it.</p>
+    <div class="method-cards">
+        <div class="method-card" data-anim="card">
+            <div class="method-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 3v18M3 8h18"/></svg>
+            </div>
+            <h3>Screen Clip It</h3>
+            <p>Take a screenshot of whatever's confusing you. Paste the image into your AI and ask for help.</p>
+            <span class="shortcut">Win + Shift + S &nbsp;/&nbsp; ⇧⌘4</span>
+        </div>
+        <div class="method-card" data-anim="card">
+            <div class="method-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><rect x="8" y="2" width="13" height="18" rx="2"/><path d="M3 6h2v14h11"/></svg>
+            </div>
+            <h3>Copy the Text</h3>
+            <p>Select and copy any text you want to understand. Paste it into your AI and ask what it means or how to adapt it.</p>
+            <span class="shortcut">Ctrl + C &nbsp;/&nbsp; ⌘C → Paste into AI</span>
+        </div>
+        <div class="method-card" data-anim="card">
+            <div class="method-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+            </div>
+            <h3>Share the Link</h3>
+            <p>Give your AI the URL to any blog entry and ask it to walk you through the content step by step.</p>
+            <span class="shortcut">Copy URL → Paste into AI</span>
+        </div>
+    </div>
+</section>
+
+<!-- ============ POWER PHRASES ============ -->
+<section class="phrases">
+    <p class="section-label">Your Secret Weapons</p>
+    <h2 class="section-title" style="color: var(--cream);">Power Phrases</h2>
+    <p class="section-sub">Steal these. Click to copy. Use them when you don't know what you don't know.</p>
+    <div class="phrase-grid">
+        <div class="phrase-card" data-phrase="Ask me questions before starting." data-anim="phrase">
+            <div class="phrase-icon">💬</div>
+            <div class="phrase-text">"Ask me questions before starting."</div>
+        </div>
+        <div class="phrase-card" data-phrase="What do you think I'm asking?" data-anim="phrase">
+            <div class="phrase-icon">🤔</div>
+            <div class="phrase-text">"What do you think I'm asking?"</div>
+        </div>
+        <div class="phrase-card" data-phrase="What am I not considering?" data-anim="phrase">
+            <div class="phrase-icon">🔍</div>
+            <div class="phrase-text">"What am I not considering?"</div>
+        </div>
+        <div class="phrase-card" data-phrase="Give me confidence ratings — what are you most and least certain about?" data-anim="phrase">
+            <div class="phrase-icon">📊</div>
+            <div class="phrase-text">"Give me confidence ratings — what are you most and least certain about?"</div>
+        </div>
+        <div class="phrase-card" data-phrase="What assumptions are you making?" data-anim="phrase">
+            <div class="phrase-icon">⚠️</div>
+            <div class="phrase-text">"What assumptions are you making?"</div>
+        </div>
+        <div class="phrase-card" data-phrase="Search the web and find evidence-based solutions." data-anim="phrase">
+            <div class="phrase-icon">🌐</div>
+            <div class="phrase-text">"Search the web and find evidence-based solutions."</div>
+        </div>
+        <div class="phrase-card" data-phrase="Let's iterate. I don't really know what I want — what's possible?" data-anim="phrase">
+            <div class="phrase-icon">🔄</div>
+            <div class="phrase-text">"Let's iterate. I don't really know what I want — what's possible?"</div>
+        </div>
+    </div>
+    <p class="phrase-hint">Click any phrase to copy it to your clipboard</p>
+</section>
+
+<!-- ============ CONVERSATION MINDSET ============ -->
+<section class="mindset">
+    <div class="mindset-inner">
+        <p class="section-label">The Key Insight</p>
+        <h2 class="section-title">Have a Conversation,<br>Not a Command</h2>
+        <p class="section-sub">Novices think the first prompt is everything. But over-specifying is an opportunity cost. The best results come from the third or fourth exchange.</p>
+        <div class="comparison">
+            <div class="comp-card before" data-anim="comp">
+                <div class="comp-label">Single Prompt Approach</div>
+                <h3>"Write me a rubric for essays"</h3>
+                <p>One shot, one output. Generic. You get what the AI assumes you want, with no room for your context.</p>
+                <div class="comp-bar-track"><div class="comp-bar-fill short"></div></div>
+                <div class="comp-stat">1× usefulness</div>
+            </div>
+            <div class="comp-card after" data-anim="comp">
+                <div class="comp-label">Conversation Approach</div>
+                <h3>"Ask me questions first…"</h3>
+                <p>Iterate, explore, push back. The AI learns your context and shows you options you hadn't imagined.</p>
+                <div class="comp-bar-track"><div class="comp-bar-fill long"></div></div>
+                <div class="comp-stat">4× usefulness</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ HONEYCOMB EXPLORE ============ -->
+<section class="explore">
+    <p class="section-label">Explore the Blog</p>
+    <h2 class="section-title">Find What Sparks Your Imagination</h2>
+    <p class="section-sub">Curated topic views into our central database. Most entries span multiple categories — for the full experience, browse the whole kit &amp; caboodle.</p>
+    <div class="honeycomb">
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d0469e3ddfd80cbaa72eaf9072e02dd" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">🌱</span><span class="hex-label">Getting<br>Started</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d4469e3ddfd80d09a2fd20e6edcadad" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">✨</span><span class="hex-label">New This<br>Week</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d0469e3ddfd80578ee5d2ba0b695f47" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">⚖️</span><span class="hex-label">Ethics<br>&amp; AI</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d3469e3ddfd80c3a31ed537ebd17059" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">📚</span><span class="hex-label">Pedagogy &amp;<br>Approach</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d5469e3ddfd801ca413d3942c833bcd" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">🧩</span><span class="hex-label">Scaffolding<br>Learning</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2da469e3ddfd8093b277dc684932c368" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">🏠</span><span class="hex-label">AI in<br>Daily Life</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2dc469e3ddfd80d3b75ef734ea9fccad" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">📈</span><span class="hex-label">Statistics</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d4469e3ddfd809d9932de5607ea3b46" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">🤖</span><span class="hex-label">Custom AI<br>& Chatbots</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/2d4469e3ddfd8089805dc5f56b29bb75" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">🎓</span><span class="hex-label">Course<br>Content</span></div>
+        </a>
+        <a class="hex-link" data-anim="hex" href="https://gossamer-duck-8b9.notion.site/307469e3ddfd806a9028e416d402b91e" target="_blank">
+            <div class="hex-content"><span class="hex-emoji">🧪</span><span class="hex-label">HTML &amp;<br>Modules</span></div>
+        </a>
+    </div>
+    <div class="cta-row">
+        <a class="cta-button" href="https://gossamer-duck-8b9.notion.site/29d469e3ddfd8077b1befe062fa9efc1?v=29d469e3ddfd8030a35c000c89bff270" target="_blank">
+            Browse the Full Database
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer-links">
+        <a href="https://gossamer-duck-8b9.notion.site/2c7469e3ddfd80be94aec82fcec00def" target="_blank">About the Oxfords</a>
+        <a href="https://gossamer-duck-8b9.notion.site/2da469e3ddfd8041a1c0d1bfbe2fb3c0" target="_blank">Contact Us</a>
+        <a href="https://gossamer-duck-8b9.notion.site/2da469e3ddfd8052bc32ee1192f0d82a" target="_blank">Support Us</a>
+    </div>
+    <p class="footer-note">Imagination is the Key — A blog by the Oxfords</p>
+</footer>
+
+<script>
+// ==========================================
+// SCROLL-REVEAL BOLD TEXT
+// ==========================================
+(function() {
+    const container = document.getElementById('revealText');
+    const sentences = container.querySelectorAll('.sentence');
+
+    // Wrap each word in a span
+    sentences.forEach(sentence => {
+        const rawHTML = sentence.innerHTML;
+        // Preserve <span class="accent"> wrappers
+        const fragments = rawHTML.split(/(<span[^>]*>.*?<\/span>)/g);
+        let wordHTML = '';
+
+        fragments.forEach(frag => {
+            if (frag.startsWith('<span')) {
+                // Extract inner text and re-wrap
+                const inner = frag.replace(/<\/?span[^>]*>/g, '');
+                const words = inner.trim().split(/\s+/);
+                const classMatch = frag.match(/class="([^"]*)"/);
+                const cls = classMatch ? classMatch[1] : '';
+                words.forEach(w => {
+                    wordHTML += `<span class="word ${cls}">${w} </span>`;
+                });
+            } else {
+                const words = frag.trim().split(/\s+/).filter(Boolean);
+                words.forEach(w => {
+                    wordHTML += `<span class="word">${w} </span>`;
+                });
+            }
+        });
+
+        sentence.innerHTML = wordHTML;
+    });
+
+    const allWords = container.querySelectorAll('.word');
+
+    function updateReveal() {
+        const section = container.closest('.philosophy');
+        const rect = section.getBoundingClientRect();
+        const sectionTop = rect.top;
+        const sectionHeight = rect.height;
+        const viewH = window.innerHeight;
+
+        // Progress: 0 when section top hits viewport bottom, 1 when section bottom hits viewport top
+        const rawProgress = (viewH - sectionTop) / (sectionHeight + viewH);
+        const progress = Math.max(0, Math.min(1, rawProgress));
+
+        // Map progress to word reveals with a leading buffer
+        const totalWords = allWords.length;
+        allWords.forEach((word, i) => {
+            const wordThreshold = (i / totalWords) * 0.75 + 0.1; // spread across 10%-85% of scroll
+            if (progress >= wordThreshold) {
+                word.classList.add('revealed');
+            } else {
+                word.classList.remove('revealed');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', updateReveal, { passive: true });
+    updateReveal();
+})();
+
+// ==========================================
+// INTERSECTION OBSERVER FOR CARDS/ELEMENTS
+// ==========================================
+(function() {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('[data-anim="card"], [data-anim="phrase"], [data-anim="comp"], [data-anim="hex"]').forEach(el => {
+        observer.observe(el);
+    });
+
+    // Stagger hex animations
+    const hexes = document.querySelectorAll('[data-anim="hex"]');
+    const hexObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const idx = Array.from(hexes).indexOf(entry.target);
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, idx * 80);
+                hexObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    hexes.forEach(h => hexObserver.observe(h));
+})();
+
+// ==========================================
+// COPY PHRASES ON CLICK
+// ==========================================
+(function() {
+    document.querySelectorAll('.phrase-card').forEach(card => {
+        card.addEventListener('click', async () => {
+            const text = card.dataset.phrase;
+            try {
+                await navigator.clipboard.writeText(text);
+                card.classList.add('copied');
+                setTimeout(() => card.classList.remove('copied'), 1500);
+            } catch {
+                // Fallback
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.left = '-9999px';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                card.classList.add('copied');
+                setTimeout(() => card.classList.remove('copied'), 1500);
+            }
+        });
+    });
+})();
+</script>
+
+</body>
+</html>
